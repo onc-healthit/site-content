@@ -5,14 +5,13 @@
 
 #### Versions and Changes to various Components in the Release 4.1.10
 
-#### Versions and Changes to various Components in the Release 4.1.9
 
 | Component                                      | Version | Updated in Release |
 |:————————————————————————-----------------------|:—---———:|———---------———————:|
 | C-CDA Certifiation Test Data                   | 1.1.1   | No                 |
 | C-CDA Code Validator API                       | 1.0.3   | No                 |
-| C-CDA Content Validator API                    | 1.1.5   | No                 |
-| C-CDA Reference Validator API                  | 1.1.4   | No                 |
+| C-CDA Content Validator API                    | 1.1.5   | Yes                |
+| C-CDA Reference Validator API                  | 1.1.4   | Yes                |
 | Edge Test Tool (Direct/Direct Edge Protoocols) | 2.3.74  | No                 |
 | SITE User Interface (site-ui-4)                | 4.1.10  | Yes                |
 | XDR Message Validator                          | 1.0.2   | No                 |
