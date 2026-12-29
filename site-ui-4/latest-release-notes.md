@@ -4,7 +4,7 @@
 
 | Component                                     | Version | Updated in Release |
 |-----------------------------------------------|---------|--------------------|
-| C-CDA Certification Test Data                 | 1.1.1   | No                 |
+| C-CDA Certification Test Data                 | 1.1.2   | Yes                |
 | C-CDA Code Validator API                      | 1.0.3   | No                 |
 | C-CDA Content Validator API                   | 1.1.6   | No                 |
 | C-CDA Reference Validator API                 | 1.1.5   | No                 |
